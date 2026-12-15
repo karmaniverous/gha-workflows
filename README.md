@@ -47,10 +47,6 @@ jobs:
       forbidden-patterns: '*.local|*.pem|*.key'
 ```
 
-### cloud-sync
-
-Syncs files using rclone. Requires `RCLONE_CONFIG` secret.
-
 ### docs
 
 Builds documentation with `npm run docs` and deploys it to GitHub Pages.
@@ -69,7 +65,3 @@ Deploys Jekyll sites to GitHub Pages.
 ### linux-compat
 
 Tests build and test across multiple Node.js versions on Linux.
-
-### sync
-
-Triggers cloud-sync workflow.
